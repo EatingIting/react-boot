@@ -1,0 +1,7 @@
+1. 명령문수행
+npm install -D tailwindcss@3 postcss autoprefixer
+npx tailwindcss init -p
+2. tailwindcss.config.js 파일설정
+3. postcss.config.js 설정
+4. CSS 파일에 Tailwind 지시어 추가
+5. https://v3.tailwindcss.com/ 공식문서보고 확인하기
